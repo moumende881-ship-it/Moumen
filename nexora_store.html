@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a35">
+  <meta name="description" content="NEXORA — كتب إلكترونية وأدوات عملية للتعلّم والتطوّر.">
+  <title>NEXORA | Read. Learn. Grow.</title>
+  <style>
+    :root{--navy:#101a35;--navy2:#18264a;--gold:#d8b66a;--cream:#f7f5ef;--ink:#182033;--muted:#697386}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+    a{color:inherit;text-decoration:none}
+    .top{background:var(--navy);color:#fff;padding:16px 6%;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .brand{font-size:25px;font-weight:800;letter-spacing:2px;color:var(--gold)}
+    .tagline{font-size:12px;color:#e8e2d4;letter-spacing:1px}
+    nav{display:flex;gap:18px;font-size:14px}
+    nav a:hover{color:var(--gold)}
+    .hero{background:linear-gradient(130deg,var(--navy),var(--navy2));color:#fff;padding:70px 7%;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:35px}
+    .eyebrow{color:var(--gold);font-weight:bold;letter-spacing:1px}
+    h1{font-size:clamp(32px,5vw,54px);line-height:1.25;margin:12px 0}
+    .hero p{max-width:610px;color:#e0e5ef}
+    .cta{display:inline-block;background:var(--gold);color:var(--navy);font-weight:bold;padding:12px 24px;border-radius:8px;margin-top:14px}
+    .book-art{max-width:260px;margin:auto;aspect-ratio:3/4;background:linear-gradient(145deg,#24345e,#0b1227);border:2px solid var(--gold);border-radius:8px;box-shadow:15px 18px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;color:#fff}
+    .book-art .symbol{font-size:48px;color:var(--gold)}
+    .book-art strong{font-size:25px;margin:12px 0}
+    .book-art small{color:#e7d9b8}
+    section{padding:55px 7%}
+    .section-title{text-align:center;margin:0 0 8px;font-size:30px;color:var(--navy)}
+    .section-sub{text-align:center;color:var(--muted);margin:0 0 30px}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,330px));justify-content:center;gap:22px}
+    .card{background:#fff;border:1px solid #e7e4dc;border-radius:14px;overflow:hidden;box-shadow:0 8px 25px rgba(16,26,53,.06)}
+    .cover{background:linear-gradient(145deg,#1d2c53,#0d142b);min-height:230px;display:flex;align-items:center;justify-content:center;padding:24px}
+    .mini-book{width:145px;height:190px;border:2px solid var(--gold);background:#152344;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:15px;box-shadow:8px 8px 0 rgba(0,0,0,.2)}
+    .mini-book b{color:var(--gold);font-size:19px}
+    .mini-book span{font-size:11px;margin-top:12px}
+    .details{padding:20px}
+    .details h3{margin:0 0 8px;color:var(--navy)}
+    .details p{margin:0;color:var(--muted);font-size:14px}
+    .meta{font-size:12px;color:#8a7444;margin:12px 0}
+    .buy{display:block;text-align:center;background:var(--navy);color:#fff;padding:10px;border-radius:7px;font-weight:bold}
+    .buy:hover{background:var(--navy2)}
+    .notice{max-width:760px;margin:22px auto 0;background:#fff8e8;border:1px solid #ead8a9;padding:14px 16px;border-radius:9px;color:#65532c;font-size:13px}
+    .about{background:#fff}
+    .about-inner{max-width:780px;margin:auto;text-align:center}
+    footer{background:var(--navy);color:#dce2ef;text-align:center;padding:25px 15px;font-size:13px}
+    footer strong{color:var(--gold)}
+    @media(max-width:700px){.hero{grid-template-columns:1fr;text-align:center;padding:48px 6%}.hero p{margin-inline:auto}.book-art{max-width:190px}.top{justify-content:center;text-align:center}nav{justify-content:center;flex-wrap:wrap}.section-title{font-size:25px}}
+  </style>
+</head>
+<body>
+  <header class="top" id="home">
+    <div>
+      <div class="brand">NEXORA</div>
+      <div class="tagline">READ. LEARN. GROW.</div>
+    </div>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a>
+      <a href="#ebooks">الكتب</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">WELCOME TO NEXORA</div>
+        <h1>خطوة صغيرة اليوم،<br>تغيير كبير غدوة.</h1>
+        <p>اكتشف كتباً إلكترونية وأدوات عملية تساعدك تتعلّم، تنظّم وقتك، وتبني عادات إيجابية خطوة بخطوة.</p>
+        <a class="cta" href="#ebooks">اكتشف الكتب</a>
+      </div>
+      <div class="book-art" aria-label="تصميم تجريبي لغلاف كتاب">
+        <div class="symbol">N</div>
+        <strong>NEXORA</strong>
+        <small>READ • LEARN • GROW</small>
+      </div>
+    </section>
+
+    <section id="ebooks">
+      <h2 class="section-title">كتبنا الإلكترونية</h2>
+      <p class="section-sub">محتوى عملي يساعدك تبدأ وتواصل التطوّر.</p>
+      <div class="products">
+        <article class="card">
+          <div class="cover">
+            <div class="mini-book">
+              <b>خطوة نحو الأفضل</b>
+              <span>دليل عملي لتطوير الذات وبناء عادات إيجابية</span>
+              <span>تمارين تطبيقية • تحدي 30 يوماً</span>
+            </div>
+          </div>
+          <div class="details">
+            <h3>خطوة نحو الأفضل</h3>
+            <p>دليل للشباب والطلاب حول تنظيم الوقت، تحديد الأهداف، بناء العادات الإيجابية، والتعامل مع الفشل.</p>
+            <div class="meta">كتاب إلكتروني · PDF · اللغة العربية</div>
+            <a class="buy" href="#contact">قريباً — اطلب الكتاب</a>
+          </div>
+        </article>
+      </div>
+      <div class="notice">
+        <strong>ملاحظة:</strong> هذا إصدار أولي للواجهة. زر الطلب لن يستقبل الدفع بعد؛ نضيف رابط دفع وتسليم آلي بعد اختيار خدمة مناسبة والتحقق من دعمها للجزائر.
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner">
+        <h2 class="section-title">عن NEXORA</h2>
+        <p>في NEXORA نؤمن أن التغيير يبدأ بخطوة بسيطة. هدفنا تقديم كتب وأدوات رقمية واضحة وعملية تساعدك على التعلّم والنمو.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">تواصل معنا</h2>
+      <p class="section-sub">سيتم إضافة البريد أو وسيلة التواصل الرسمية هنا قبل إطلاق المتجر.</p>
+    </section>
+  </main>
+
+  <footer>
+    <strong>NEXORA</strong> — Read. Learn. Grow.<br>
+    © <span id="year"></span> NEXORA. جميع الحقوق محفوظة.
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
